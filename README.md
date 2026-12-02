@@ -1,5 +1,8 @@
 # MVP — Minimum Viable Person
 
+A two-button survival tracker — tap ATE when you eat, DRANK when you drink, and a countdown computes how long you have left. **Gemma 3n runs fully on-device**, writing persona lines and weekly judgments; deterministic math owns the survival logic. Offline-first, no account, no API key.
+
+
 *knows how long you'll survive.*
 
 Built for [Hacktoberfest 2026 — Week 3: Slow and Steady](https://dev.to/challenges/hacktoberfest-week3-2026-10-19).
